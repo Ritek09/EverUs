@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982340954787",
+    "project_id": "everus-947d2",
+    "storage_bucket": "everus-947d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982340954787:android:f67955296916c46709ed16",
+        "android_client_info": {
+          "package_name": "com.example.mca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAokBkLgZ8jI59H3XUvHBKl5PnKOjmBwm8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
